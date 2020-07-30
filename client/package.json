@@ -55,7 +55,7 @@
         "eslint-plugin-vue": "^6.2.2",
         "vue-template-compiler": "^2.6.11",
         "webpack": "^4.44.0",
-        "webpack-bundle-analyzer": "^2.9.0",
+        "webpack-bundle-analyzer": "^3.3.2",
         "webpack-cli": "^3.3.12",
         "webpack-dev-server": "^2.11.5",
         "webpack-merge": "^4.1.0"
