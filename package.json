@@ -6,7 +6,7 @@
     "scripts": {
         "test": "cross-env NODE_ENV=test && node ./node_modules/mocha/bin/mocha  --harmony --timeout 30000",
         "dev": "cross-env NODE_ENV=development && sequelize db:migrate && node --harmony app.js",
-        "start": "node src/app.js --exec \"npm run node && lint\"",
+        "start": "node_modules/nodemon/bin/nodemon.js src/app.js --exec 'npm run lint && node'",
         "lint": "true || node_modules/.bin/eslint \"**/*.js\"",
         "seed": "node ./seed/index.js"
     },
