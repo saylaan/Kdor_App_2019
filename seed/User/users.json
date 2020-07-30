@@ -1,0 +1,15 @@
+[{
+    "username": "saylaan",
+    "description": "",
+    "color": "#d60c7e",
+    "hash": "$2a$12$Bt5fVxCv0WA/Aq8OJzO0nuhmqlI1sPmlY78ccdhkksNg1wPHhYz4K",
+    "admin": false,
+    "picture": ""
+}, {
+    "username": "adminadmin",
+    "description": "",
+    "color": "#d60c7e",
+    "hash": "$2a$12$Bt5fVxCv0WA/Aq8OJzO0nuhmqlI1sPmlY78ccdhkksNg1wPHhYz4K",
+    "admin": true,
+    "picture": ""
+}]
