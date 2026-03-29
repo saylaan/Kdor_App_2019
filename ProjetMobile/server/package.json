@@ -23,7 +23,7 @@
     "async": "^3.2.0",
     "chance": "^1.1.6",
     "color": "^3.1.2",
-    "express": "^4.17.1",
+    "express": "^4.22.1",
     "http": "0.0.1-security",
     "one": "^6.0.1",
     "typescript": "^3.9.7",
